@@ -1,0 +1,7 @@
+{
+  "name": "AetherKeys - Air Piano",
+  "description": "A futuristic, gesture-controlled virtual piano. Play music in the air using hand tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
